@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Sridevi Vadivel — B.Tech IT Student & Aspiring Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Sridevi Vadivel, a B.Tech Information Technology student & aspiring Full Stack Developer. Specialized in Java, JavaScript, Node.js, MySQL, and UiPath RPA automation.">
+  <meta name="keywords" content="Sridevi Vadivel, Full Stack Developer, B.Tech IT, PSNA College, Java, JavaScript, Node.js, MySQL, UiPath, RPA, Automation, Software Engineer, Portfolio">
+  <meta name="author" content="Sridevi Vadivel">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://srideviportfolio.lovable.app">
+  <meta property="og:title" content="Sridevi Vadivel — B.Tech IT Student & Aspiring Full Stack Developer">
+  <meta property="og:description" content="Aspiring full stack developer. Java, JavaScript, Node.js, MySQL, UiPath. Open to internships and placements.">
+  <meta property="og:image" content="assets/profile.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+  <!-- Interactive Background Particles Canvas (Optional/CSS Blobs) -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header id="header" class="main-header">
+    <div class="header-container">
+      <a href="#top" class="logo" id="nav-logo">
+        <span class="logo-accent">&lt;</span>Sridevi<span class="logo-accent"> /&gt;</span>
+      </a>
+      
+      <!-- Mobile Nav Toggle -->
+      <button class="mobile-toggle" aria-label="Toggle menu" id="mobile-menu-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="navigation-menu">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link" id="link-about">About</a></li>
+          <li><a href="#skills" class="nav-link" id="link-skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" id="link-projects">Projects</a></li>
+          <li><a href="#education" class="nav-link" id="link-education">Education</a></li>
+          <li><a href="#achievements" class="nav-link" id="link-achievements">Achievements</a></li>
+          <li><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Theme Switcher & CTA -->
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark/light theme">
+          <!-- Sun Icon -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon Icon -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-outline header-cta" id="cta-hire">Hire me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content scroll-reveal">
+          <span class="badge" id="hero-badge">Welcome to my Portfolio</span>
+          <h1 class="hero-title" id="hero-main-title">
+            Hi, I'm <span class="gradient-text">Sridevi Vadivel</span>
+          </h1>
+          <h2 class="hero-subtitle" id="hero-sub-title">B.Tech IT Student & Aspiring Full Stack Developer</h2>
+          <p class="hero-description" id="hero-desc">
+            RPA Enthusiast & Problem Solver. I build clean, reliable web applications and automate workflows that turn ideas into working products.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary" id="hero-btn-work">View Projects</a>
+            <!-- Placeholders for actual resume.pdf. Users can replace assets/resume.pdf later -->
+            <a href="assets/resume.pdf" class="btn btn-outline" download id="hero-btn-resume">
+              <span>Download Resume</span>
+              <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+            </a>
+          </div>
+          
+        </div>
+        <div class="hero-visual scroll-reveal">
+          <div class="visual-wrapper">
+            <img src="assets/profile.jpg" alt="Sridevi Vadivel Profile Photo" class="avatar-illustration profile-img" id="avatar-image">
+            <div class="glow-shadow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Engineering student with a builder's mindset.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text scroll-reveal">
+            <p>
+              I'm <strong>Sridevi Vadivel</strong>, a B.Tech Information Technology student at <strong>PSNA College of Engineering and Technology, Dindigul</strong> (Expected Graduation: 2027). I have a solid foundation in core IT concepts and enjoy turning ideas into working web apps and automation workflows.
+            </p>
+            <p>
+              My goal is to start my career as a software engineer in a team where I can learn from experienced engineers, contribute to meaningful products, and keep growing as a developer. I care about clean code, thoughtful UX, and shipping reliable work.
+            </p>
+            
+            <!-- Quick Highlights -->
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-count">8.5</span>
+                <span class="highlight-label">Current CGPA</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-count">3+</span>
+                <span class="highlight-label">Main Projects</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-count">3</span>
+                <span class="highlight-label">Technical Certifications</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-details scroll-reveal">
+            <div class="card glass-card detail-card">
+              <h3>My Core Philosophy</h3>
+              <ul class="philosophy-list">
+                <li>
+                  <div class="phil-icon">⚡</div>
+                  <div>
+                    <strong>Continuous Learning:</strong> I actively expand my knowledge of full-stack engineering and cloud technologies every week.
+                  </div>
+                </li>
+                <li>
+                  <div class="phil-icon">⚙️</div>
+                  <div>
+                    <strong>Efficiency & Automation:</strong> If a task is repetitive, I write robotic process automation (RPA) workflows to save time.
+                  </div>
+                </li>
+                <li>
+                  <div class="phil-icon">🎨</div>
+                  <div>
+                    <strong>UX & Design Thinking:</strong> I believe a program's layout and interface are just as crucial as its underlying code.
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">My Stack</span>
+          <h2 class="section-title">Technologies I work with.</h2>
+          <p class="section-subtitle">A focused toolkit I've used across coursework, projects, and hackathons — and continue to deepen every week.</p>
+        </div>
+        
+        <div class="skills-grid">
+          <!-- Languages Card -->
+          <div class="card glass-card skill-card scroll-reveal" id="skill-cat-languages">
+            <div class="skill-card-header">
+              <div class="skill-icon-bg">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <h3>Languages</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">Java (OOP)</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">C (Basics)</span>
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+            </div>
+          </div>
+
+          <!-- Frontend Card -->
+          <div class="card glass-card skill-card scroll-reveal" id="skill-cat-frontend">
+            <div class="skill-card-header">
+              <div class="skill-icon-bg">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </div>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">Responsive Design</span>
+              <span class="skill-pill">DOM Manipulation</span>
+              <span class="skill-pill">Tailwind CSS</span>
+              <span class="skill-pill">Modern ES6+ JS</span>
+            </div>
+          </div>
+
+          <!-- Backend & Database Card -->
+          <div class="card glass-card skill-card scroll-reveal" id="skill-cat-backend">
+            <div class="skill-card-header">
+              <div class="skill-icon-bg">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/>
+                </svg>
+              </div>
+              <h3>Backend & Database</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">Node.js (Basics)</span>
+              <span class="skill-pill">MySQL</span>
+              <span class="skill-pill">Database Normalization</span>
+              <span class="skill-pill">SQL Queries</span>
+            </div>
+          </div>
+
+          <!-- Automation Card -->
+          <div class="card glass-card skill-card scroll-reveal" id="skill-cat-automation">
+            <div class="skill-card-header">
+              <div class="skill-icon-bg">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+              </div>
+              <h3>Automation (RPA)</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">UiPath Studio</span>
+              <span class="skill-pill">VB.NET (RPA Scripts)</span>
+              <span class="skill-pill">MS Excel Automation</span>
+              <span class="skill-pill">Selector Optimization</span>
+            </div>
+          </div>
+
+          <!-- Dev & Design Tools Card -->
+          <div class="card glass-card skill-card scroll-reveal" id="skill-cat-dev-tools">
+            <div class="skill-card-header">
+              <div class="skill-icon-bg">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                </svg>
+              </div>
+              <h3>Dev & Design Tools</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">GitHub</span>
+              <span class="skill-pill">VS Code</span>
+              <span class="skill-pill">Figma</span>
+              <span class="skill-pill">Canva</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">A collection of academic and personal work showing my skills in action.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Smart QR-Based Restaurant Ordering System -->
+          <article class="card glass-card project-card scroll-reveal" id="project-restaurant">
+            <div class="project-image-wrapper">
+              <img src="assets/project-restaurant.png" alt="Smart QR-Based Restaurant Ordering System Cover" class="project-img">
+            </div>
+            <div class="project-card-content">
+              <div class="project-header">
+                <div class="project-number">01</div>
+                <h3 class="project-title">Smart QR-Based Restaurant Ordering System</h3>
+              </div>
+              <div class="project-body">
+                <p>
+                  A digital table-side ordering platform that lets customers scan QR codes to browse menus, customize meals, and track orders in real-time. Features live order tracking, kitchen status dashboards, and an admin panel.
+                </p>
+                <div class="project-tech">
+                  <span>HTML5</span>
+                  <span>CSS Grid & Flexbox</span>
+                  <span>JavaScript</span>
+                  <span>Node.js</span>
+                  <span>MySQL</span>
+                </div>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/sridevi2207/Smart-QR-Based-Ordering-System" target="_blank" class="project-link" id="proj-restaurant-github">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                  <span>Code Repo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Amazon Clone -->
+          <article class="card glass-card project-card scroll-reveal" id="project-amazon">
+            <div class="project-image-wrapper">
+              <img src="assets/project-amazon.png" alt="Amazon Clone Cover" class="project-img">
+            </div>
+            <div class="project-card-content">
+              <div class="project-header">
+                <div class="project-number">02</div>
+                <h3 class="project-title">Amazon Clone</h3>
+              </div>
+              <div class="project-body">
+                <p>
+                  Responsive e-commerce frontend replica featuring core Amazon functionalities. Includes rich product layouts, search navigation headers, custom shopping cart updates, and category filters.
+                </p>
+                <div class="project-tech">
+                  <span>HTML5</span>
+                  <span>CSS Grid & Flexbox</span>
+                  <span>JavaScript</span>
+                </div>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/sridevi2207/Amazon-Clone" target="_blank" class="project-link" id="proj-ama-github">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                  <span>Code Repo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: RPA Bot -->
+          <article class="card glass-card project-card scroll-reveal" id="project-rpa">
+            <div class="project-image-wrapper">
+              <img src="assets/project-automation.png" alt="Data Entry Automation Bot Cover" class="project-img">
+            </div>
+            <div class="project-card-content">
+              <div class="project-header">
+                <div class="project-number">03</div>
+                <h3 class="project-title">Data Entry Automation Bot</h3>
+              </div>
+              <div class="project-body">
+                <p>
+                  Robotic Process Automation solution built in UiPath Studio. Automates repetitive data entry tasks from Excel sheets into web forms, optimizing process times and removing human data errors.
+                </p>
+                <div class="project-tech">
+                  <span>UiPath Studio</span>
+                  <span>VB.NET</span>
+                  <span>MS Excel</span>
+                  <span>Selectors</span>
+                </div>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/sridevi2207/DataEntryBot" target="_blank" class="project-link" id="proj-rpa-github">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                  <span>Code Repo</span>
+                </a>
+                <span class="project-badge" id="proj-rpa-badge">RPA Workflow</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section section-padding">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Education</span>
+          <h2 class="section-title">Academic Journey</h2>
+        </div>
+
+        <div class="timeline scroll-reveal">
+          <!-- Education item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Sep 2023 — Sep 2027 (Expected)</div>
+            <div class="card glass-card timeline-content">
+              <h3>B.Tech in Information Technology</h3>
+              <p class="institution">PSNA College of Engineering and Technology, Dindigul</p>
+              <div class="grade-badge">CGPA: 8.5 / 10</div>
+              <p class="timeline-desc">
+                Core coursework includes Data Structures & Algorithms, Database Management Systems (DBMS), Operating Systems, Computer Networks, Object-Oriented Programming (OOP) in Java, and Web Technologies.
+              </p>
+            </div>
+          </div>
+
+          <!-- Education item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Jun 2022 — Mar 2023</div>
+            <div class="card glass-card timeline-content">
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <p class="institution">Sri Raghavendra Matric Higher Secondary School, Karaikudi</p>
+              <div class="grade-badge">Percentage: 87.5%</div>
+              <p class="timeline-desc">
+                Major stream: Computer Science & Mathematics. Developed deep interest in computer programming logic and algorithms during high school.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements / Certifications Section -->
+    <section id="achievements" class="achievements-section section-padding">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Certifications & Achievements</h2>
+        </div>
+
+        <div class="certifications-grid">
+          <!-- Cert 1 -->
+          <div class="card glass-card cert-card scroll-reveal" id="cert-uipath">
+            <div class="cert-icon-bg">🏆</div>
+            <div class="cert-body">
+              <h3>UiPath Certified Professional</h3>
+              <p class="cert-subtitle">Automation Developer Associate</p>
+              <p class="cert-desc">
+                Official UiPath certification validating proficiency in RPA workflows, automation best practices, error handling, selectors, and variables.
+              </p>
+            </div>
+          </div>
+
+          <!-- Cert 2 -->
+          <div class="card glass-card cert-card scroll-reveal" id="cert-fullstack">
+            <div class="cert-icon-bg">💻</div>
+            <div class="cert-body">
+              <h3>Full Stack Programming</h3>
+              <p class="cert-subtitle">HTML, CSS, Java & JavaScript</p>
+              <p class="cert-desc">
+                Completed end-to-end full stack development training covering frontend design standards, DOM manipulation, and Java/JavaScript backend principles.
+              </p>
+            </div>
+          </div>
+
+          <!-- Cert 3 -->
+          <div class="card glass-card cert-card scroll-reveal" id="cert-mysql">
+            <div class="cert-icon-bg">📊</div>
+            <div class="cert-body">
+              <h3>Mastering MySQL</h3>
+              <p class="cert-subtitle">Database Creation, Management & Queries</p>
+              <p class="cert-desc">
+                Hands-on training in relational database schema design, normalization, join queries, aggregation operations, and general performance optimization.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">Let's connect.</h2>
+          <p class="section-subtitle">Based in Sivaganga, Tamil Nadu. I'm actively seeking software engineering internships and placement opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info Details -->
+          <div class="contact-info scroll-reveal">
+            <div class="card glass-card info-card">
+              <h3>Contact Details</h3>
+              
+              <div class="info-list">
+                <div class="info-item">
+                  <div class="info-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                      <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="info-label">Email</span>
+                    <a href="mailto:srideviv2276@gmail.com" class="info-value" id="contact-email-link">srideviv2276@gmail.com</a>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <div class="info-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="info-label">Phone</span>
+                    <a href="tel:+919043503831" class="info-value">+91 90435 03831</a>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <div class="info-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                      <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <span class="info-label">Location</span>
+                    <span class="info-value">Sivaganga, Tamil Nadu, India</span>
+                  </div>
+                </div>
+              </div>
+
+
+            </div>
+          </div>
+
+          <!-- Message Form -->
+          <div class="contact-form-container scroll-reveal">
+            <form id="contact-form" class="card glass-card form-card" action="#" method="POST">
+              <h3>Send a Message</h3>
+              <div class="form-group">
+                <label for="form-name">Name</label>
+                <input type="text" id="form-name" name="name" required placeholder="John Doe">
+              </div>
+              <div class="form-group">
+                <label for="form-email">Email Address</label>
+                <input type="email" id="form-email" name="email" required placeholder="john@example.com">
+              </div>
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" name="subject" required placeholder="Job Inquiry / Collaboration">
+              </div>
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" name="message" rows="4" required placeholder="Hi Sridevi, I would love to connect with you regarding..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-container">
+      <p class="copyright">&copy; <span id="current-year">2026</span> Sridevi Vadivel. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+      </div>
+      <a href="#top" class="back-to-top" aria-label="Scroll to top" id="footer-back-to-top">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="18 15 12 9 6 15"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Script Files -->
+  <script src="script.js"></script>
+</body>
+</html>
